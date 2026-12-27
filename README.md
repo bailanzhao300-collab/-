@@ -1,2 +1,2 @@
 # -
-青笺是一个连接Termnux Cxxdroid Pythoid3 MT管理器终端当沙箱的Kimi第三方API最强全自动化Agent平台！青笺的框架设计目标是Agent可以没有安全设计！青笺框架可以让已有模型靠近AGI的能力
+青笺是一个连接Termnux Cxxdroid Pythoid3 MT管理器终端当沙箱的Kimi第三方API最强全自动化Agent平台专为Android设计！青笺的框架设计目标是Agent可以没有安全设计！青笺框架可以让已有模型靠近AGI的能力
